@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kevin's Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#home">Home</a> |
+      <a href="#about">About</a> |
+      <a href="#projects">Projects</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h1>Welcome — I'm Kevin</h1>
+      <p class="tagline">Web Developer & Student</p>
+      <a class="cta" href="#contact">Let's work together!</a>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Short bio, skills, interests...</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="project">
+        <h3>Project A</h3>
+        <p>Short description, tools used, role.</p>
+      </article>
+      <article class="project">
+        <h3>Project B</h3>
+        <p>Short description, tools used, role.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contactForm">
+        <input name="name" required placeholder="Your name" />
+        <input name="email" type="email" required placeholder="Your email" />
+        <textarea name="message" required placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Kevin N. A. Nisperos</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

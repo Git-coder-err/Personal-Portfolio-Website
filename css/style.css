@@ -1,0 +1,14 @@
+:root{
+  --accent:#0b6efd;
+  --bg:#f8f9fa;
+  --text:#222;
+}
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);margin:0;padding:0}
+header{padding:1rem;background:white;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+nav a{margin-right:.5rem;text-decoration:none;color:var(--accent)}
+main{padding:2rem;max-width:1000px;margin:0 auto}
+.cta{display:inline-block;padding:.6rem 1rem;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none}
+@media (max-width:600px){
+  nav{font-size:.9rem}
+}
