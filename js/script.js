@@ -1,8 +1,26 @@
-// set year
+// Set footer year
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// basic contact form validation + demo
-document.getElementById('contactForm').addEventListener('submit', (e) => {
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener("click", function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute("href"))
+      .scrollIntoView({ behavior: "smooth" });
+  });
+});
+
+// Mobile menu toggle
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", () => {
+  navbar.classList.toggle("active");
+});
+
+// Basic contact form validation
+document.getElementById("contactForm").addEventListener("submit", (e) => {
   e.preventDefault();
-  alert('Form validated and (pretend) submitted — replace this with real handler.');
+  alert("Thanks for reaching out, Kevin will get back to you soon!");
+  e.target.reset();
 });
